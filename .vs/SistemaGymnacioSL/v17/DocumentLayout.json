@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|c:\\users\\alejandro\\documents\\proyecto_visual_basic\\systemgymnaciooriginal_alejandroescalantevaldivieso\\sistemagymnaciosl\\sistemagymnaciovb\\modulosistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\modulosistema.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|c:\\users\\alejandro\\documents\\proyecto_visual_basic\\systemgymnaciooriginal_alejandroescalantevaldivieso\\sistemagymnaciosl\\sistemagymnaciovb\\formulario\\seguridad\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\formulario\\seguridad\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|c:\\users\\alejandro\\documents\\proyecto_visual_basic\\systemgymnaciooriginal_alejandroescalantevaldivieso\\sistemagymnaciosl\\sistemagymnaciovb\\formulario\\seguridad\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\formulario\\seguridad\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|c:\\users\\alejandro\\documents\\proyecto_visual_basic\\systemgymnaciooriginal_alejandroescalantevaldivieso\\sistemagymnaciosl\\sistemagymnaciovb\\formulario\\principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\formulario\\principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\sistemagymnaciovb\\formulario\\clientes\\frmregistrarcliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\formulario\\clientes\\frmregistrarcliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|c:\\users\\alejandro\\documents\\proyecto_visual_basic\\systemgymnaciooriginal_alejandroescalantevaldivieso\\sistemagymnaciosl\\sistemagymnaciovb\\formulario\\clientes\\frmregistrarcliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D410D292-9F18-4795-9CD5-6871A048774B}|SistemaGymnacioVB\\SistemaGymnacioVB.vbproj|solutionrelative:sistemagymnaciovb\\formulario\\clientes\\frmregistrarcliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModuloSistema.vb",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\ModuloSistema.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\ModuloSistema.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\ModuloSistema.vb",
+              "RelativeToolTip": "SistemaGymnacioVB\\ModuloSistema.vb",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAcAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T21:07:59.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.vb",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "RelativeToolTip": "SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T21:06:54.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaGymnacioVB\\Formulario\\Seguridad\\Login.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T21:07:28.613Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Principal.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Principal.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\Formulario\\Principal.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Principal.vb [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaGymnacioVB\\Formulario\\Principal.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T21:06:21.743Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmRegistrarCliente.vb",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "RelativeToolTip": "SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAswA4BAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-08T09:14:33.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmRegistrarCliente.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "RelativeDocumentMoniker": "SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb",
+              "ToolTip": "C:\\Users\\Alejandro\\Documents\\Proyecto_Visual_Basic\\SystemGymnacioOriginal_AlejandroEscalanteValdivieso\\SistemaGymnacioSL\\SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaGymnacioVB\\Formulario\\Clientes\\frmRegistrarCliente.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-08T09:14:21.387Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

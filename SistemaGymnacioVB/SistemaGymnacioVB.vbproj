@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D410D292-9F18-4795-9CD5-6871A048774B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>SistemaGymnacioVB.My.MyApplication</StartupObject>
+    <RootNamespace>SistemaGymnacioVB</RootNamespace>
+    <AssemblyName>SistemaGymnacioVB</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>SistemaGymnacioVB.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>SistemaGymnacioVB.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Formulario\Seguridad\Login.Designer.vb">
+      <DependentUpon>Login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Seguridad\Login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmClienteEliminado.Designer.vb">
+      <DependentUpon>frmClienteEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmClienteEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmGestionarDatosFisicos.Designer.vb">
+      <DependentUpon>frmGestionarDatosFisicos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmGestionarDatosFisicos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmHistorialRegistroCliente.Designer.vb">
+      <DependentUpon>frmHistorialRegistroCliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmHistorialRegistroCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmHistorialRutina.Designer.vb">
+      <DependentUpon>frmHistorialRutina.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmHistorialRutina.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmObjetivoCliente.Designer.vb">
+      <DependentUpon>frmObjetivoCliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmObjetivoCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmProgresoCliente.Designer.vb">
+      <DependentUpon>frmProgresoCliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmProgresoCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmRegistrarCliente.Designer.vb">
+      <DependentUpon>frmRegistrarCliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmRegistrarCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmRegistrarLesiones.Designer.vb">
+      <DependentUpon>frmRegistrarLesiones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmRegistrarLesiones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmTipoObjetivo.Designer.vb">
+      <DependentUpon>frmTipoObjetivo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmTipoObjetivo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoMembresia.Designer.vb">
+      <DependentUpon>frmContratoMembresia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoMembresia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoPlan.Designer.vb">
+      <DependentUpon>frmContratoPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoPlan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmCrearMembresia.Designer.vb">
+      <DependentUpon>frmCrearMembresia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmCrearMembresia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmGestionarContratos.Designer.vb">
+      <DependentUpon>frmGestionarContratos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmGestionarContratos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmGestionarPlanes.Designer.vb">
+      <DependentUpon>frmGestionarPlanes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmGestionarPlanes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmRegistroAsistencia.Designer.vb">
+      <DependentUpon>frmRegistroAsistencia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmRegistroAsistencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmMetodoPago.Designer.vb">
+      <DependentUpon>frmMetodoPago.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmMetodoPago.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmPagoContratoMembresia.Designer.vb">
+      <DependentUpon>frmPagoContratoMembresia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmPagoContratoMembresia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmPagoContratoPlan.Designer.vb">
+      <DependentUpon>frmPagoContratoPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmPagoContratoPlan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmHistorialPago.Designer.vb">
+      <DependentUpon>frmHistorialPago.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmHistorialPago.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmCrearUsuario.Designer.vb">
+      <DependentUpon>frmCrearUsuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmCrearUsuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmGestionarRoles.Designer.vb">
+      <DependentUpon>frmGestionarRoles.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmGestionarRoles.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmHistorialUsuarios.Designer.vb">
+      <DependentUpon>frmHistorialUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmHistorialUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmRegistrarEmpleado.Designer.vb">
+      <DependentUpon>frmRegistrarEmpleado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmRegistrarEmpleado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerUsuarioEliminados.Designer.vb">
+      <DependentUpon>frmVerUsuarioEliminados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerUsuarioEliminados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerDatosFisicosEliminados.Designer.vb">
+      <DependentUpon>frmVerDatosFisicosEliminados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerDatosFisicosEliminados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerHistorialRutinaEliminado.Designer.vb">
+      <DependentUpon>frmVerHistorialRutinaEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerHistorialRutinaEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerLesionesEliminadas.Designer.vb">
+      <DependentUpon>frmVerLesionesEliminadas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerLesionesEliminadas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerObjetivoClienteEliminado.Designer.vb">
+      <DependentUpon>frmVerObjetivoClienteEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerObjetivoClienteEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerProgresoClienteEliminado.Designer.vb">
+      <DependentUpon>frmVerProgresoClienteEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerProgresoClienteEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerTipoObjetivoEliminado.Designer.vb">
+      <DependentUpon>frmVerTipoObjetivoEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Clientes\frmVerTipoObjetivoEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoEliminado.Designer.vb">
+      <DependentUpon>frmContratoEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmContratoEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerContratoMembresiaEliminada.Designer.vb">
+      <DependentUpon>frmVerContratoMembresiaEliminada.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerContratoMembresiaEliminada.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerContratoPlanEliminado.Designer.vb">
+      <DependentUpon>frmVerContratoPlanEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerContratoPlanEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerGestionarPlanesEliminados.Designer.vb">
+      <DependentUpon>frmVerGestionarPlanesEliminados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerGestionarPlanesEliminados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerMembresiaEliminada.Designer.vb">
+      <DependentUpon>frmVerMembresiaEliminada.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\PlanesMembresias\frmVerMembresiaEliminada.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerMetodoPagoEliminado.Designer.vb">
+      <DependentUpon>frmVerMetodoPagoEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerMetodoPagoEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerPagoContratoMembresiaEliminado.Designer.vb">
+      <DependentUpon>frmVerPagoContratoMembresiaEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerPagoContratoMembresiaEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerPagoContratoPlanEliminado.Designer.vb">
+      <DependentUpon>frmVerPagoContratoPlanEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Pagos\frmVerPagoContratoPlanEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerEmpleadoEliminado.Designer.vb">
+      <DependentUpon>frmVerEmpleadoEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerEmpleadoEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerRolEliminado.Designer.vb">
+      <DependentUpon>frmVerRolEliminado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Personal\frmVerRolEliminado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAcercaNosotros.Designer.vb">
+      <DependentUpon>frmAcercaNosotros.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAcercaNosotros.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAsignarPermisos.Designer.vb">
+      <DependentUpon>frmAsignarPermisos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAsignarPermisos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModuloSistema.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Formulario\Principal.Designer.vb">
+      <DependentUpon>Principal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario\Principal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Formulario\Seguridad\Login.resx">
+      <DependentUpon>Login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmClienteEliminado.resx">
+      <DependentUpon>frmClienteEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmGestionarDatosFisicos.resx">
+      <DependentUpon>frmGestionarDatosFisicos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmHistorialRegistroCliente.resx">
+      <DependentUpon>frmHistorialRegistroCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmHistorialRutina.resx">
+      <DependentUpon>frmHistorialRutina.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmObjetivoCliente.resx">
+      <DependentUpon>frmObjetivoCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmProgresoCliente.resx">
+      <DependentUpon>frmProgresoCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmRegistrarCliente.resx">
+      <DependentUpon>frmRegistrarCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmRegistrarLesiones.resx">
+      <DependentUpon>frmRegistrarLesiones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmTipoObjetivo.resx">
+      <DependentUpon>frmTipoObjetivo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmContratoMembresia.resx">
+      <DependentUpon>frmContratoMembresia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmContratoPlan.resx">
+      <DependentUpon>frmContratoPlan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmCrearMembresia.resx">
+      <DependentUpon>frmCrearMembresia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmGestionarContratos.resx">
+      <DependentUpon>frmGestionarContratos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmGestionarPlanes.resx">
+      <DependentUpon>frmGestionarPlanes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmRegistroAsistencia.resx">
+      <DependentUpon>frmRegistroAsistencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmHistorialPago.resx">
+      <DependentUpon>frmHistorialPago.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmMetodoPago.resx">
+      <DependentUpon>frmMetodoPago.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmPagoContratoMembresia.resx">
+      <DependentUpon>frmPagoContratoMembresia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmPagoContratoPlan.resx">
+      <DependentUpon>frmPagoContratoPlan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmCrearUsuario.resx">
+      <DependentUpon>frmCrearUsuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmGestionarRoles.resx">
+      <DependentUpon>frmGestionarRoles.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmHistorialUsuarios.resx">
+      <DependentUpon>frmHistorialUsuarios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmRegistrarEmpleado.resx">
+      <DependentUpon>frmRegistrarEmpleado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmVerUsuarioEliminados.resx">
+      <DependentUpon>frmVerUsuarioEliminados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerDatosFisicosEliminados.resx">
+      <DependentUpon>frmVerDatosFisicosEliminados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerHistorialRutinaEliminado.resx">
+      <DependentUpon>frmVerHistorialRutinaEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerLesionesEliminadas.resx">
+      <DependentUpon>frmVerLesionesEliminadas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerObjetivoClienteEliminado.resx">
+      <DependentUpon>frmVerObjetivoClienteEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerProgresoClienteEliminado.resx">
+      <DependentUpon>frmVerProgresoClienteEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Clientes\frmVerTipoObjetivoEliminado.resx">
+      <DependentUpon>frmVerTipoObjetivoEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmContratoEliminado.resx">
+      <DependentUpon>frmContratoEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmVerContratoMembresiaEliminada.resx">
+      <DependentUpon>frmVerContratoMembresiaEliminada.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmVerContratoPlanEliminado.resx">
+      <DependentUpon>frmVerContratoPlanEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmVerGestionarPlanesEliminados.resx">
+      <DependentUpon>frmVerGestionarPlanesEliminados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\PlanesMembresias\frmVerMembresiaEliminada.resx">
+      <DependentUpon>frmVerMembresiaEliminada.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmVerMetodoPagoEliminado.resx">
+      <DependentUpon>frmVerMetodoPagoEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmVerPagoContratoMembresiaEliminado.resx">
+      <DependentUpon>frmVerPagoContratoMembresiaEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Pagos\frmVerPagoContratoPlanEliminado.resx">
+      <DependentUpon>frmVerPagoContratoPlanEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmVerEmpleadoEliminado.resx">
+      <DependentUpon>frmVerEmpleadoEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Personal\frmVerRolEliminado.resx">
+      <DependentUpon>frmVerRolEliminado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAcercaNosotros.resx">
+      <DependentUpon>frmAcercaNosotros.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAsignarPermisos.resx">
+      <DependentUpon>frmAsignarPermisos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario\Principal.resx">
+      <DependentUpon>Principal.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Imagenes\Fondos\Fondo gymancio.png" />
+    <Content Include="Imagenes\Iconos\actualizar-usuario.png" />
+    <Content Include="Imagenes\Iconos\actualizar.png" />
+    <Content Include="Imagenes\Iconos\agrandar.png" />
+    <Content Include="Imagenes\Iconos\agregar-usuario.png" />
+    <Content Include="Imagenes\Iconos\agregar.png" />
+    <Content Include="Imagenes\Iconos\buscar-usuario.png" />
+    <Content Include="Imagenes\Iconos\buscar.png" />
+    <Content Include="Imagenes\Iconos\cerrar.png" />
+    <Content Include="Imagenes\Iconos\configuraciones.png" />
+    <Content Include="Imagenes\Iconos\eliminar-usuario.png" />
+    <Content Include="Imagenes\Iconos\limpiar.png" />
+    <Content Include="Imagenes\Iconos\limpieza-datos.png" />
+    <Content Include="Imagenes\Iconos\minimizar.png" />
+    <Content Include="Imagenes\Iconos\registrar-asistencia.png" />
+    <Content Include="Imagenes\Iconos\registrar-usuario.png" />
+    <Content Include="Imagenes\Iconos\usuario.png" />
+    <Content Include="Imagenes\Logos\Logo.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
